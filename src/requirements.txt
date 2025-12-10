@@ -1,0 +1,10 @@
+# Django and REST Framework
+Django>=3.2,<4.0
+djangorestframework>=3.12,<4.0
+django-cors-headers>=3.10,<4.0
+
+# MongoDB Driver
+pymongo>=3.12,<4.0
+
+# ASGI Server (optional, for production)
+asgiref>=3.4,<4.0
