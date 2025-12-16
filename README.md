@@ -6,7 +6,6 @@ I have also added comments in my best possible way that I learned from my previo
 
 
 
-
 ## API Endpoints
 
 | Method | Endpoint | Description |
